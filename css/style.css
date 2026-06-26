@@ -1,0 +1,15 @@
+.box {
+    background-color: bisque;
+    border: 3px solid black;
+    border-radius: 20px;
+    padding: 50px 100px 10px 10px;
+}
+
+.text {
+    border: 3px solid red;
+    margin: 30px;
+    padding: 10px 20px 40px 50px;
+}
+.mbig{
+    margin: 70px;
+}
