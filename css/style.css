@@ -1,15 +1,50 @@
-.box {
-    background-color: bisque;
-    border: 3px solid black;
-    border-radius: 20px;
-    padding: 50px 100px 10px 10px;
+
+
+
+.blue {
+
+    border: 5px solid blue;
+    border-radius: 1000px;
+
+}
+.black {
+
+    border: 5px solid black;
+    border-radius: 1000px;
+
 }
 
-.text {
-    border: 3px solid red;
-    margin: 30px;
-    padding: 10px 20px 40px 50px;
+.rings {
+    margin-left: 40%;
+
 }
-.mbig{
-    margin: 70px;
+.big {
+    font-size: 200px;
+
+
 }
+
+.red {
+
+    border: 5px solid red;
+    border-radius: 1000px;
+
+}
+.yellow {
+
+    border: 5px solid yellow;
+    border-radius: 1000px;
+
+}
+.green {
+
+    border: 5px solid green;
+    border-radius: 1000px;
+
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
